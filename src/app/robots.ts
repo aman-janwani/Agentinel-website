@@ -1,26 +1,26 @@
-import { MetadataRoute } from 'next';
+import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
-        userAgent: '*',
-        allow: '/',
+        userAgent: "*",
+        allow: "/",
       },
       {
         userAgent: [
-          'PerplexityBot',
-          'OAI-SearchBot',
-          'ChatGPT-User',
-          'Claude-SearchBot',
-          'ClaudeBot',
-          'Google-Extended',
-          'Applebot-Extended',
-          'GPTBot'
+          "PerplexityBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "ClaudeBot",
+          "Google-Extended",
+          "Applebot-Extended",
+          "GPTBot",
         ],
-        allow: '/',
+        allow: "/",
       },
     ],
-    sitemap: 'https://agentinel.com/sitemap.xml',
+    sitemap: "https://agentinel.amanjanwani.in/sitemap.xml",
   };
 }
